@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CV Freelance - Mochamad Imam</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: blueviolet;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #fff;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    /* SIDEBAR */
+    .sidebar {
+      background: #2c3e50;
+      color: #fff;
+      padding: 30px;
+    }
+
+    .sidebar h2 {
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    .sidebar p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section h3 {
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #3498db;
+      padding: 5px 10px;
+      margin: 5px 5px 0 0;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+
+    /* MAIN CONTENT */
+    .main {
+      padding: 30px;
+    }
+
+    .name {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .job {
+      color: #3498db;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .main h3 {
+      margin-top: 30px;
+      color: #2c3e50;
+    }
+
+    .experience, .education {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 15px;
+      background: #3498db;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #217dbb;
+    }
+
+    @media(max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>Kontak</h2>
+    <p>📍 Jl. Ters. Suryani, Kota Bandung, Indonesia</p>
+    <p>📞 082241813799</p>
+    <p>📧 mochamadimam121@email.com</p>
+
+    <div class="section">
+      <h3>Keahlian</h3>
+      <div class="skills">
+        <span>Membuat website</span>
+        <span>Word</span>
+        <span>Excel</span>
+        <span>Editing Video</span>
+        <span>Mau Bekerja di Bidang Apapun</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Ketersediaan</h3>
+      <p>✔ Freelance / Remote</p>
+      <p>✔ Siap revisi</p>
+      <p>✔ Siap Bekerja dibidang apapun</p>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="name">Mochamad Imam</div>
+    <div class="job">Freelancer | Bidang Keahlian</div>
+
+    <p id="profile">
+      Freelancer yang berpengalaman di bidang desain / penulisan / editing.
+      Terbiasa bekerja dengan deadline dan komunikasi online.
+    </p>
+
+    <h3>Pengalaman</h3>
+    <div class="experience">
+      <strong>Freelancer – Proyek Mandiri</strong> <br>
+      <strong>Bekerja di Konveksi</strong> <br>
+      <strong>Membuka Isi ulang air galon</strong> <br>
+      <strong>Berjualan Tahu dan Susu Murni</strong> <br>
+      <ul>
+        <li>Mengerjakan proyek klien online</li>
+        <li>Menyelesaikan pekerjaan tepat waktu</li>
+        <li>Menyesuaikan kebutuhan klien</li>
+      </ul>
+    </div>
+
+    <h3>Pendidikan</h3>
+    <div class="education">
+      <strong>STMIK Mardira Indonesia / Teknik Informatika S1 </strong><br>
+    </div>
+  </div>
+</div>
+
+<script>
+  function ubahProfil() {
+    document.getElementById("profile").innerText =
+      "Saya adalah freelancer yang kreatif, bertanggung jawab, dan siap membantu klien mencapai target proyek secara profesional.";
+  }
+</script>
+
+</body>
+</html>
